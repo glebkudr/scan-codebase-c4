@@ -1,0 +1,11 @@
+{
+  "schema_version": "2.0",
+  "task_id": "",
+  "decision": "approved",
+  "feedback": [],
+  "verified_evidence_ids": [],
+  "verified_evidence_transitions": [],
+  "verified_no_stale_claim_deletions": [],
+  "unsupported_patch_paths": [],
+  "created_at": ""
+}

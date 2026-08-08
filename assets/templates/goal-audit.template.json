@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0",
+  "goal_epoch": "",
+  "goal_objective_sha256": "",
+  "blocker_audit": {
+    "fingerprint": null,
+    "consecutive_goal_turns": 0,
+    "first_seen_at": null,
+    "last_seen_at": null,
+    "observations": []
+  },
+  "updated_at": ""
+}

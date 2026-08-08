@@ -1,0 +1,6 @@
+interface:
+  display_name: "Scan codebase C4"
+  short_description: "Build a reusable C4 ontological repository index."
+  default_prompt: "Use $scan-codebase-c4 to fully scan this repository into a C4 ontological index through a built-in Codex Goal, then register the resulting memory in its project rules."
+policy:
+  allow_implicit_invocation: false

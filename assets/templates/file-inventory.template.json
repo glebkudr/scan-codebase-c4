@@ -1,0 +1,29 @@
+{
+  "schema_version": "2.0",
+  "repositories": [
+    {
+      "id": "",
+      "root": "",
+      "scan_mode": "fresh",
+      "target_ref": null,
+      "base_ref": null,
+      "resolved_target_sha": null,
+      "resolved_base_sha": null,
+      "active_branch": "",
+      "active_commit_sha": ""
+    }
+  ],
+  "snapshot": {
+    "algorithm": "sha256",
+    "digest": "",
+    "captured_at": ""
+  },
+  "files": [],
+  "summary": {
+    "included": 0,
+    "excluded": 0,
+    "missing": 0,
+    "deleted": 0
+  },
+  "updated_at": ""
+}

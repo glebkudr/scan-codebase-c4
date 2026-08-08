@@ -1,0 +1,25 @@
+{
+  "schema_version": "2.0",
+  "task": {
+    "id": "",
+    "title": "",
+    "c4_level": "",
+    "selection_mode": "explicit"
+  },
+  "source_batch": {
+    "candidate_files": [],
+    "included_files": [],
+    "omitted_files": [],
+    "requested_followups": []
+  },
+  "analysis": {
+    "understanding_patch": [],
+    "resolved_hypotheses": [],
+    "new_hypotheses": [],
+    "evidence": [],
+    "evidence_transitions": [],
+    "required_context_files": []
+  },
+  "status": "staged",
+  "created_at": ""
+}

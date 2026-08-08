@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "repository": {
+    "roots": [],
+    "scan_mode": "fresh",
+    "active_branch": "",
+    "active_commit_sha": "",
+    "source_snapshot_digest": "",
+    "updated_at": ""
+  },
+  "c4": {
+    "context": {
+      "system_name": "",
+      "system_purpose": "",
+      "actors": [],
+      "external_systems": [],
+      "domains": [],
+      "user_journeys": []
+    },
+    "containers": []
+  },
+  "supporting_views": {
+    "domain_glossary": [],
+    "api_surface": [],
+    "data_schema": [],
+    "authn_authz": [],
+    "workflows_jobs": [],
+    "configuration": [],
+    "deployment_topology": [],
+    "external_integrations": [],
+    "observability": [],
+    "testing_strategy": [],
+    "i18n_l10n": [],
+    "security_posture": []
+  },
+  "coverage": {
+    "files_total": 0,
+    "files_full": 0,
+    "files_partial": 0,
+    "files_unscanned": 0
+  }
+}

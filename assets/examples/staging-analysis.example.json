@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.0",
+  "task": {
+    "id": "task-context-001",
+    "title": "Map product context from top-level docs and entrypoints",
+    "c4_level": "Context",
+    "selection_mode": "explicit"
+  },
+  "source_batch": {
+    "candidate_files": [
+      "README.md",
+      "backend/app/api/analysis.py"
+    ],
+    "included_files": [
+      "README.md",
+      "backend/app/api/analysis.py"
+    ],
+    "omitted_files": [],
+    "requested_followups": []
+  },
+  "analysis": {
+    "understanding_patch": [
+      {
+        "op": "replace",
+        "path": "/c4/context/system_name",
+        "value": "Repository analysis service"
+      },
+      {
+        "op": "add",
+        "path": "/supporting_views/api_surface/-",
+        "value": {
+          "name": "analysis API",
+          "summary": "Accepts analysis jobs and coordinates repository scans."
+        }
+      }
+    ],
+    "resolved_hypotheses": [],
+    "new_hypotheses": [
+      {
+        "id": "H-001",
+        "question": "Which persistent store backs session state in production?",
+        "status": "open",
+        "related_paths": [
+          "backend/app/core/database.py"
+        ],
+        "related_c4_level": "Container",
+        "created_by_task": "task-context-001",
+        "notes": []
+      }
+    ],
+    "evidence": [
+      {
+        "id": "task-context-001:README.md",
+        "file_path": "README.md",
+        "status": "active",
+        "role": "claim",
+        "source_state": "present",
+        "source_sha256": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+        "line_ref": "1-30",
+        "snippet": "Repository analysis service ...",
+        "reasoning": "The README frames the product purpose and the top-level user workflow.",
+        "supports_paths": [
+          "/c4/context/system_name"
+        ],
+        "removes_paths": [],
+        "superseded_by": []
+      },
+      {
+        "id": "task-context-001:backend/app/api/analysis.py",
+        "file_path": "backend/app/api/analysis.py",
+        "status": "active",
+        "role": "claim",
+        "source_state": "present",
+        "source_sha256": "60303ae22b998861830e397d55f92be0311a2afc0a5243c565855c2e14d42850",
+        "line_ref": "1-80",
+        "snippet": "router.post('/analysis' ...)",
+        "reasoning": "The API file shows that repository analysis is exposed as a callable service surface.",
+        "supports_paths": [
+          "/supporting_views/api_surface/0"
+        ],
+        "removes_paths": [],
+        "superseded_by": []
+      }
+    ],
+    "evidence_transitions": [],
+    "required_context_files": []
+  },
+  "status": "staged",
+  "created_at": "2026-03-30T00:00:00Z"
+}
